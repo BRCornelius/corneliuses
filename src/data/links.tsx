@@ -96,6 +96,20 @@ export const links: NolaLink[] = [
     ),
   },
   {
+    title: "Spotlight",
+    subtitle: "Places, everyone",
+    description:
+      "Nadia and Braidan's practice stage — a guide to each play, their lines and songs, and a warm coach who listens to every take and helps them nail it.",
+    href: "https://theater.brcornelius.com",
+    domain: "theater.brcornelius.com",
+    icon: (
+      // The Spotlight app's own favicon (the theater masks), so the card matches the app.
+      <span className="text-2xl leading-none" aria-hidden>
+        🎭
+      </span>
+    ),
+  },
+  {
     title: "Code Buddy",
     subtitle: "One puzzle at a time",
     description:
