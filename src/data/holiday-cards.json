@@ -1,8 +1,18 @@
 [
   {
+    "year": 2018,
+    "aspect": 1.5,
+    "frame": null
+  },
+  {
     "year": 2019,
     "aspect": 0.7142,
-    "frame": null
+    "frame": {
+      "x": 51.5,
+      "y": 59.2,
+      "width": 25.5,
+      "height": 14.2
+    }
   },
   {
     "year": 2021,
